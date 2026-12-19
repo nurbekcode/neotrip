@@ -140,3 +140,4 @@ GitHub.sublime-settings
 db.sqlite3
 django_cache/
 media/
+form_rate_limits.sqlite3*

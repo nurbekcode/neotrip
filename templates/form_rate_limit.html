@@ -1,0 +1,20 @@
+{% load static %}
+<!doctype html>
+<html lang="{{ language }}">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ title }} - NeoTrip</title>
+    <link rel="stylesheet" href="{% static 'assets/css/bootstrap.min.css' %}">
+    <link rel="stylesheet" href="{% static 'assets/css/style.css' %}">
+</head>
+<body>
+    <main class="container d-flex align-items-center justify-content-center min-vh-100 py-5">
+        <div class="text-center" style="max-width: 560px;">
+            <h1 class="sec-title mb-3">{{ title }}</h1>
+            <p class="mb-4">{{ message }}</p>
+            <a href="{{ form_url }}" class="th-btn style3">{{ back_label }}</a>
+        </div>
+    </main>
+</body>
+</html>
