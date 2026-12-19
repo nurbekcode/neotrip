@@ -1,0 +1,434 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% load static %}
+
+{% block body %}
+
+<div class="th-hero-wrapper hero-1" id="hero">
+    <div class="swiper th-slider hero-slider-1" id="heroSlide1" data-slider-options='{"effect":"fade","menu": ["", "", ""],"heroSlide1": {"swiper-container": {"pagination": {"el": ".swiper-pagination", "clickable": true }}}}'>
+        <div class="swiper-wrapper" style="height: 670px;">
+            <div class="swiper-slide">
+                <div class="hero-inner">
+                    <div class="th-hero-bg" data-bg-src="{% static 'assets/img/hero/hero_bg_1_1.jpg' %}">
+                    </div>
+                    <div class="container">
+                        <div class="hero-style1">
+                            <h2 class="hero-title" style="font-family: 'Lucida Calligraphy', cursive; font-style: italic; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);" data-ani="slideinup" data-ani-delay="0.4s">
+                                {% trans 'Uzbekistan according to your desires' %}
+                            </h2>
+                            <div class="btn-group" data-ani="slideinup" data-ani-delay="0.6s">
+                                <a href="{% url 'tours' %}" class="th-btn th-icon">{% trans 'Explore Tours' %}</a>
+                                <a href="{% url 'main_about' %}" class="th-btn style2 th-icon">{% trans 'About Us' %}</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="hero-inner">
+                    <div class="th-hero-bg" data-bg-src="{% static 'assets/img/hero/hero_bg_1_2.jpg' %}">
+                    </div>
+                    <div class="container">
+                        <div class="hero-style1">
+                            <h2 class="hero-title" style="font-family: 'Lucida Calligraphy', cursive; font-style: italic; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);" data-ani="slideinup" data-ani-delay="0.4s">
+                                {% trans 'Enchantments and mysteries of the Orient' %}
+                            </h2>
+                            <div class="btn-group" data-ani="slideinup" data-ani-delay="0.6s">
+                                <a href="{% url 'tours' %}" class="th-btn th-icon">{% trans 'Explore Tours' %}</a>
+                                <a href="{% url 'main_about' %}" class="th-btn style2 th-icon">{% trans 'About Us' %}</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="hero-inner">
+                    <div class="th-hero-bg" data-bg-src="{% static 'assets/img/hero/hero_bg_1_3.jpg' %}">
+                    </div>
+                    <div class="container">
+                        <div class="hero-style1">
+                            <h2 class="hero-title" style="font-family: 'Lucida Calligraphy', cursive; font-style: italic; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);" data-ani="slideinup" data-ani-delay="0.4s">
+                                {% trans 'Create your tailor-made trip to Central Asia' %}
+                            </h2>
+                            <div class="btn-group" data-ani="slideinup" data-ani-delay="0.6s">
+                                <a href="{% url 'tours' %}" class="th-btn th-icon">{% trans 'Explore Tours' %}</a>
+                                <a href="{% url 'main_about' %}" class="th-btn style2 th-icon">{% trans 'About Us' %}</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="th-swiper-custom">
+            <button data-slider-prev="#heroSlide1" class="slider-arrow slider-prev"><img src="{% static 'assets/img/icon/right-arrow.svg' %}" alt=""></button>
+            <div class="slider-pagination"></div>
+            <button data-slider-next="#heroSlide1" class="slider-arrow slider-next"><img src="{% static 'assets/img/icon/left-arrow.svg' %}" alt=""></button>
+        </div>
+
+    </div>
+</div>
+<!--======== / Hero Section ========--><!--==============================
+Booking Area  
+==============================-->
+<!--==============================
+Category Area  
+==============================-->
+<br></br> <!--==============================
+destination Area  
+==============================-->
+{% if last_three_dests %}
+<div class="destination-area position-relative overflow-hidden ">
+    <div class="container">
+        <div class="title-area text-center">
+            <h2 class="sec-title">{% trans 'Popular Destination' %}</h2>
+        </div>
+        <div class="swiper th-slider destination-slider slider-drag-wrap" id="aboutSlider1" data-slider-options='{"breakpoints":{"0":{"slidesPerView":1},"576":{"slidesPerView":"2"},"992":{"slidesPerView":"3"},"1200":{"slidesPerView":"3"}},"effect":"coverflow","coverflowEffect":{"rotate":"0","stretch":"95","depth":"212","modifier":"1"},"centeredSlides":"true"}'>
+            <div class="swiper-wrapper">
+                {% for destination in last_three_dests %}
+                <div class="swiper-slide">
+                    <div class="destination-box gsap-cursor">
+                        <div class="destination-img" style="width: 100%; height: 100%;">
+                            <img src="{{ destination.photo.url }}" style="width: 500px; height: 700px;" alt="destination image">
+                            <div class="destination-content">
+                                <div class="media-left">
+                                    <h4 class="box-title">
+                                        <a href="{% url 'destination_detail' destination.id %}">{{ destination.city }}</a>
+                                    </h4>
+                                    <span class="destination-subtitle">{{ destination.country.name }}</span>
+                                </div>
+                                <div class="">
+                                    <a href="{% url 'destination_detail' destination.id %}" class="th-btn style2 th-icon">{% trans 'View All' %}</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endif %}
+
+<!--==============================
+About Area  
+==============================-->
+<div class="about-area position-relative overflow-hidden space" id="about-sec">
+    <div class="container">
+        <div class="row">
+            <div class="col-xl-6">
+                <div class="img-box1">
+                    <div class="img1">
+                        <img src="{% static 'assets/img/normal/about_1_1.jpg' %}" style="width: 312px; height: 630px;" alt="About">
+                    </div>
+                    <div class="img2">
+                        <img src="{% static 'assets/img/normal/about_1_2.jpg' %}" style="width: 312px; height: 315px;" alt="About">
+                    </div>
+                    <div class="img3">
+                        <img src="{% static 'assets/img/normal/about_1_3.jpg' %}" style="width: 312px; height: 315px;" alt="About">
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-6">
+                <div class="ps-xl-4 ms-xl-2">
+                    <div class="title-area mb-20 pe-xl-5 me-xl-5">
+                        <h4 class="sec-title mb-20 pe-xl-5 me-xl-5 heading">{% trans 'We specialize in the following tours in Uzbekistan :' %}</h4>
+                    </div>
+                    <div class="about-item-wrap">
+                        <p class="sec-text mb-30">{% trans 'Custom Tours in Uzbekistan' %}</p>
+                        <p class="sec-text mb-30">{% trans 'Large Group Tours' %}</p>
+                        <p class="sec-text mb-30">{% trans 'Small Group Tours' %}</p>
+                        <p class="sec-text mb-30">{% trans 'VIP Tours' %}</p>
+                        <p class="sec-text mb-30">{% trans 'Tours to Samarkand and Shakhrisabz' %}</p>
+                        <p class="sec-text mb-30">{% trans 'Tours to Bukhara' %}</p>
+                        <p class="sec-text mb-30">{% trans 'Tours to Nukus and Khiva' %}</p>
+                        <p class="sec-text mb-30">{% trans 'Tours in the Fergana Valley' %}</p>
+                        <p class="sec-text mb-30">{% trans 'Tours to Tashkent and Chimgan' %}</p>
+                        <p class="sec-text mb-30">{% trans 'Tours to Nurata, Yurt Camps, and Aydarkul Lake' %}</p>
+                        <p class="sec-text mb-30">{% trans 'Tours to Southern Uzbekistan, including Termez' %}</p>
+                        <p class="sec-text mb-30">{% trans 'Horseback Riding Tours' %}</p>
+                    </div>
+                    <div class="mt-35"><a href="{% url 'tours' %}" class="th-btn style3 th-icon">{% trans 'Learn More' %}</a></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="shape-mockup shape1 d-none d-xl-block" data-top="12%" data-left="2%">
+        <img src="{% static 'assets/img/shape/shape_1.png' %}" alt="shape">
+    </div>
+    <div class="shape-mockup shape2 d-none d-xl-block" data-top="20%" data-left="3%">
+        <img src="{% static 'assets/img/shape/shape_2.png' %}" alt="shape">
+    </div>
+    <div class="shape-mockup shape3 d-none d-xl-block" data-top="14%" data-left="8%">
+        <img src="{% static 'assets/img/shape/shape_3.png' %}" alt="shape">
+    </div>
+    <div class="shape-mockup about-rating d-none d-xxl-block" data-bottom="45%" data-right="2%">
+        <i class=""></i><span></span>
+    </div>
+    </div>
+</div>
+<!--==============================
+Service Area  
+==============================-->
+{% if last_four_tours %}
+<section class="position-relative bg-top-center overflow-hidden space" id="service-sec" style="background-size: 1920px 800px; background-repeat: no-repeat; background-position: center center;" data-bg-src="{% static 'assets/img/bg/tour_bg_1.jpg' %}">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6 offset-lg-3">
+                <div class="title-area text-center">
+                    <h2 class="sec-title" style="color: whitesmoke;">{% trans 'The most famous circuits' %}</h2>
+                </div>
+            </div>
+        </div>
+        <div class="slider-area tour-slider ">
+            <div class="swiper th-slider has-shadow slider-drag-wrap" data-slider-options='{"breakpoints":{"0":{"slidesPerView":1},"576":{"slidesPerView":"1"},"768":{"slidesPerView":"2"},"992":{"slidesPerView":"2"},"1200":{"slidesPerView":"3"},"1300":{"slidesPerView":"4"}}}'>
+                <div class="swiper-wrapper">
+                    {% for tour in last_four_tours %}
+                    <div class="swiper-slide">
+                        <div class="tour-box th-ani gsap-cursor">
+                            <div class="tour-box_img global-img">
+                                <!-- Fixed the image src -->
+                                <img src="{{ tour.photo.url }}" alt="Tour Image" style="width: 600px; height: 274px;">
+                            </div>
+                            <div class="tour-content">
+                                <h3 class="box-title">
+                                    <!-- Ensure the URL name 'tour_tour_detail' matches your Django URL configuration -->
+                                    <a href="{% url 'tour_tour_detail' tour.id %}">{{ tour.title }}</a>
+                                </h3>
+                                <h4 class="tour-box_price">
+                                    <span class="currency">{{ tour.calc_disc }}</span>
+                                </h4>
+                                <div class="tour-action">
+                                    <span><i class="fa-light fa-clock"></i> {{ tour.duration }}</span>
+                                    <a href="{% url 'tour_tour_detail' tour.id %}" class="th-btn style4 th-icon">{% trans 'Book Now' %}</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+{% endif %}
+
+
+
+<!--==============================
+Gallery Area  
+==============================-->
+<div class="gallery-area ">
+    <div class="container th-container">
+        <div class="title-area text-center">
+            <h2 class="sec-title">{% trans 'Recent Gallery' %}</h2>
+        </div>
+        <div class="row gy-10 gx-10 justify-content-center align-items-center">
+            <div class="col-md-6 col-lg-2">
+                <div class="gallery-card">
+                    <div class="box-img global-img">
+                        <a href="{% static 'assets/img/gallery/gallery_1_1.jpg' %}" class="popup-image">
+                            <div class="icon-btn"><i class="fal fa-magnifying-glass-plus"></i></div>
+                            <img src="{% static 'assets/img/gallery/gallery_1_1.jpg' %}" style="width: 742px; height: 256px;" alt="gallery image">
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-md-6 col-lg-2">
+                <div class="gallery-card">
+                    <div class="box-img global-img">
+                        <a href="{% static 'assets/img/gallery/gallery_1_2.jpg' %}" class="popup-image">
+                            <div class="icon-btn"><i class="fal fa-magnifying-glass-plus"></i></div>
+                            <img src="{% static 'assets/img/gallery/gallery_1_2.jpg' %}" style="width: 742px; height: 206px;" alt="gallery image">
+                        </a>
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <div class="box-img global-img">
+                        <a href="{% static 'assets/img/gallery/gallery_1_3.jpg' %}" class="popup-image">
+                            <div class="icon-btn"><i class="fal fa-magnifying-glass-plus"></i></div>
+                            <img src="{% static 'assets/img/gallery/gallery_1_3.jpg' %}" style="width: 742px; height: 206px;" alt="gallery image">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-2">
+                <div class="gallery-card">
+                    <div class="box-img global-img">
+                        <a href="{% static 'assets/img/gallery/gallery_1_4.jpg' %}" class="popup-image">
+                            <div class="icon-btn"><i class="fal fa-magnifying-glass-plus"></i></div>
+                            <img src="{% static 'assets/img/gallery/gallery_1_4.jpg' %}" alt="gallery image">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-2">
+                <div class="gallery-card">
+                    <div class="box-img global-img">
+                        <a href="{% static 'assets/img/gallery/gallery_1_5.jpg' %}" class="popup-image">
+                            <div class="icon-btn"><i class="fal fa-magnifying-glass-plus"></i></div>
+                            <img src="{% static 'assets/img/gallery/gallery_1_5.jpg' %}" style="width: 742px; height: 206px;" alt="gallery image">
+                        </a>
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <div class="box-img global-img">
+                        <a href="{% static 'assets/img/gallery/gallery_1_6.jpg' %}" class="popup-image">
+                            <div class="icon-btn"><i class="fal fa-magnifying-glass-plus"></i></div>
+                            <img src="{% static 'assets/img/gallery/gallery_1_6.jpg' %}" style="width: 742px; height: 206px;" alt="gallery image">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-2">
+                <div class="gallery-card">
+                    <div class="box-img global-img">
+                        <a href="{% static 'assets/img/gallery/gallery_1_7.jpg' %}" class="popup-image">
+                            <div class="icon-btn"><i class="fal fa-magnifying-glass-plus"></i></div>
+                            <img src="{% static 'assets/img/gallery/gallery_1_7.jpg' %}" style="width: 742px; height: 256px;" alt="gallery image">
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+    <div class="shape-mockup  d-none d-xl-block" data-top="-25%" data-left="0%">
+        <img src="{% static 'assets/img/shape/line.png' %}" alt="shape">
+    </div>
+    <div class="shape-mockup movingX d-none d-xl-block" data-top="30%" data-left="3%">
+        <img class="gmovingX" src="{% static 'assets/img/shape/shape_4.png' %}" alt="shape">
+    </div>
+</div><!--==============================
+Counter Area  
+==============================-->
+<div class="counter-area space">
+    <div class="container">
+        <div class="row">
+
+            <div class="col-sm-6 col-xl-3 counter-card-wrap">
+                <div class="counter-card">
+                    <div class="counter-shape"><span></span></div>
+                    <div class="media-body">
+                        <h3 class="box-number"><span class="counter-number">15</span></h3>
+                        <h6 class="counter-title">{% trans 'Years Experience' %}</h6>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-xl-3 counter-card-wrap">
+                <div class="counter-card">
+                    <div class="counter-shape"><span></span></div>
+                    <div style="margin-top: -20px;" class="media-body">
+                        <img style="width: 75px; height: 75px;" src="{% static 'assets/img/bg/1.png' %}" alt="">
+                        <h1 class="counter-title">{% trans 'No intermediary' %}</h1>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-xl-3 counter-card-wrap">
+                <div class="counter-card">
+                    <div class="counter-shape"><span></span></div>
+                    <div class="media-body">
+                        <h3 class="box-number"><span class="counter-number">100</span>%</h3>
+                        <h6 class="counter-title">{% trans 'Tailor-made tours' %}</h6>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-xl-3 counter-card-wrap">
+                <div class="counter-card">
+                    <div class="counter-shape"><span></span></div>
+                    <div class="media-body">
+                        <h3 class="box-number"><span class="counter-number">24</span>/7</h3>
+                        <h6 class="counter-title">{% trans 'Local assistance' %}</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="shape-mockup shape1 d-none d-xl-block" data-top="30%" data-left="2%">
+        <img src="{% static 'assets/img/shape/shape_1.png' %}" alt="shape">
+    </div>
+    <div class="shape-mockup shape2 d-none d-xl-block" data-top="45%" data-left="2%">
+        <img src="{% static 'assets/img/shape/shape_2.png' %}" alt="shape">
+    </div>
+    <div class="shape-mockup shape3 d-none d-xl-block" data-top="32%" data-left="7%">
+        <img src="{% static 'assets/img/shape/shape_3.png' %}" alt="shape">
+    </div>
+    <div class="shape-mockup d-none d-xl-block" data-bottom="0%" data-left="3%">
+        <img src="{% static 'assets/img/shape/shape_6.png' %}" alt="shape">
+    </div>
+    <div class="shape-mockup jump d-none d-xl-block" data-top="5%" data-right="5%">
+        <img src="{% static 'assets/img/shape/shape_5.png' %}" alt="shape">
+    </div>
+</div> <!--==============================
+Team Area  
+==============================-->
+<!--==============================
+Brand Area  
+==============================-->
+<!--==============================
+Blog Area  
+==============================-->
+{% if last_five_testimonials %}
+<section class="testi-area overflow-hidden space" id="testi-sec">
+    <div class="container-fluid p-0">
+        <div class="title-area mb-20 text-center">
+            <h2 class="sec-title">{% trans 'Traveler Reviews' %}</h2>
+        </div>
+        <div class="slider-area">
+            <div class="swiper th-slider testiSlider1 has-shadow" id="testiSlider1" data-slider-options='{"breakpoints":{"0":{"slidesPerView":1},"767":{"slidesPerView":"2","centeredSlides":"true"},"992":{"slidesPerView":"2","centeredSlides":"true"},"1200":{"slidesPerView":"2","centeredSlides":"true"},"1400":{"slidesPerView":"3","centeredSlides":"true"}}}'>
+                <div class="swiper-wrapper">
+                    {% for testimonial in last_five_testimonials %}
+                        <div class="swiper-slide">
+                            <div class="testi-card">
+                                <div class="testi-card_wrapper">
+                                    <div class="testi-card_profile">
+                                        <div class="testi-card_avater">
+                                            <!-- Add a default or dynamic image later -->
+                                            <img src="{% static 'assets/img/testimonial/testi_1_1.jpg' %}" style="width: 72px;" alt="testimonial">
+                                        </div>
+                                        <div class="media-body">
+                                            <h3 class="box-title">{{ testimonial.name }}</h3>
+                                            <span class="testi-card_desig">Traveller</span>
+                                        </div>
+                                    </div>
+                                    <div class="testi-card_review">
+                                        <!-- Assuming a fixed number of stars -->
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                </div>
+
+                                <p class="testi-card_text">{{ testimonial.message }}</p>
+                                <div class="testi-card-quote">
+                                    <img src="{% static 'assets/img/icon/testi-quote.svg' %}" alt="img">
+                                </div>
+                            </div>
+                        </div>
+                    {% endfor %}
+                </div>
+                <div class="slider-pagination"></div>
+            </div>
+        </div>
+    </div>
+    <div class="shape-mockup d-none d-xl-block" data-bottom="-2%" data-right="0%">
+        <img src="{% static 'assets/img/shape/line2.png' %}" alt="shape">
+    </div>
+    <div class="shape-mockup movingX d-none d-xl-block" data-top="30%" data-left="5%">
+        <img src="{% static 'assets/img/shape/shape_7.png' %}" alt="shape">
+    </div>
+</section>
+{% endif %}
+
+{% endblock body %}

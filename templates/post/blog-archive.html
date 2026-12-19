@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% load static %}
+
+{% block body %}
+
+    <!--==============================
+    Breadcumb
+============================== -->
+<div class="breadcumb-wrapper " data-bg-src="{% static 'assets/img/bg/breadcumb-bg.jpg' %}" style="height: 600px;">
+    <div class="container">
+        <div class="breadcumb-content">
+            <ul class="breadcumb-menu">
+            </ul>
+        </div>
+    </div>
+</div><!--==============================
+Blog Area
+==============================-->
+<section class="th-blog-wrapper space-top space-extra-bottom">
+    <div class="container">
+        <div class="row">
+            <div class="col-xxl-8 col-lg-7">
+                {% for post in page_obj %}
+                <div class="th-blog blog-single has-post-thumbnail">
+                    <div class="blog-img">
+                        <a href="{% url 'detail_post' post.id %}"><img src="{{ post.photo.url }}" alt="{% trans 'Blog Image' %}"></a>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <a class="author" href="{% url 'post_post_list' %}"><i class="fa-light fa-user"></i>{% trans "By Admin" %}</a>
+                            <a href="{% url 'post_post_list' %}"><i class="fa-solid fa-calendar-days"></i>{{ post.created_at|date:"l, j F Y" }}</a>
+                            <a href="{% url 'detail_post' post.id %}"><img src="{% static 'assets/img/icon/map.svg' %}" alt="">{% trans "Tour Guide" %}</a>
+                        </div>
+                        <h2 class="blog-title"><a href="{% url 'detail_post' post.id %}">{{ post.title }}</a></h2>
+                        <p class="blog-text">
+                            {% if post.body|length > 500 %}
+                                {{ post.body|safe|slice:":500" }}... <a href="{% url 'detail_post' post.id %}">{% trans "Read More" %}</a>
+                            {% else %}
+                                {{ post.body|safe }}
+                            {% endif %}
+                        </p>
+                    </div>
+                </div>
+                {% endfor %}
+                <div class="th-pagination">
+                    <ul>
+                        {% if page_obj.has_previous %}
+                            <li>
+                                <a class="prev-page" href="?page={{ page_obj.previous_page_number }}">
+                                    <img src="{% static 'assets/img/icon/arrow-left4.svg' %}" alt="">
+                                </a>
+                            </li>
+                        {% endif %}
+                    
+                        {% for num in page_obj.paginator.page_range %}
+                            <li>
+                                <a href="?page={{ num }}" 
+                                    class="{% if page_obj.number == num %}active{% endif %}">
+                                    {{ num }}
+                                </a>
+                            </li>
+                        {% endfor %}
+                                
+                        {% if page_obj.has_next %}
+                            <li>
+                                <a class="next-page" href="?page={{ page_obj.next_page_number }}">
+                                    {% trans "Next" %} <img src="{% static 'assets/img/icon/arrow-right4.svg' %}" alt="">
+                                </a>
+                            </li>
+                        {% endif %}
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock body %}

@@ -1,0 +1,2284 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-16 17:08+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || "
+"(n%100>=11 && n%100<=14)? 2 : 3);\n"
+
+#: core/settings.py:150
+msgid "French"
+msgstr "Французский"
+
+#: core/settings.py:151
+msgid "English"
+msgstr "Английский"
+
+#: core/settings.py:152
+msgid "Russian"
+msgstr "Русский"
+
+#: templates/base.html:103
+msgid ""
+"Rapidiously myocardinate cross-platform intellectual capital model. "
+"Appropriately create interactive infrastructures"
+msgstr ""
+
+#: templates/base.html:153 templates/base.html:237 templates/base.html:300
+#: templates/user/my_orders.html:17
+msgid "Home"
+msgstr "Главная"
+
+#: templates/base.html:155 templates/base.html:239 templates/index.html:21
+#: templates/index.html:38 templates/index.html:55
+msgid "About Us"
+msgstr "О нас"
+
+#: templates/base.html:157 templates/base.html:241
+msgid "Destination"
+msgstr "Направление"
+
+#: templates/base.html:160 templates/base.html:244
+msgid "Tour"
+msgstr "Тур"
+
+#: templates/base.html:163 templates/base.html:247
+msgid "Blog"
+msgstr "Блог"
+
+#: templates/base.html:166 templates/base.html:250
+msgid "Contact us"
+msgstr "Связаться с нами"
+
+#: templates/base.html:212
+msgid "Logout"
+msgstr "Выйти"
+
+#: templates/base.html:214
+msgid "Sign In / Register"
+msgstr "Войти / Зарегистрироваться"
+
+#: templates/base.html:258 templates/index.html:205
+msgid "Book Now"
+msgstr "Забронировать сейчас"
+
+#: templates/base.html:284
+msgid ""
+"Our agency is your trusted partner in making your dream journey a reality. "
+"We offer unforgettable trips with the best service and affordable prices."
+msgstr ""
+"Наше агентство — ваш надежный партнер в осуществлении вашей мечты о "
+"путешествии. Мы предлагаем незабываемые поездки с лучшим обслуживанием и "
+"доступными ценами."
+
+#: templates/base.html:301
+msgid "About us"
+msgstr "О нас"
+
+#: templates/base.html:302
+msgid "Terms of Service"
+msgstr "Условия обслуживания"
+
+#: templates/base.html:303
+msgid "Tour Booking Now"
+msgstr "Забронировать тур сейчас"
+
+#: templates/base.html:310
+msgid "Get In Touch"
+msgstr "Свяжитесь с нами"
+
+#: templates/base.html:340
+msgid "Instagram Post"
+msgstr ""
+
+#: templates/index.html:17
+msgid "Uzbekistan according to your desires"
+msgstr "Узбекистан по вашему желанию"
+
+#: templates/index.html:20 templates/index.html:37 templates/index.html:54
+msgid "Explore Tours"
+msgstr "Исследуйте туры"
+
+#: templates/index.html:34
+msgid "Enchantments and mysteries of the Orient"
+msgstr "Чары и тайны Востока."
+
+#: templates/index.html:51
+msgid "Create your tailor-made trip to Central Asia"
+msgstr "Создайте свое индивидуальное путешествие в Центральную Азию"
+
+#: templates/index.html:84
+msgid "Popular Destination"
+msgstr "Популярное направление"
+
+#: templates/index.html:101
+msgid "View All"
+msgstr "Просмотреть все"
+
+#: templates/index.html:136
+msgid "We specialize in the following tours in Uzbekistan :"
+msgstr "Мы специализируемся на следующих турах по Узбекистану:"
+
+#: templates/index.html:139
+msgid "Custom Tours in Uzbekistan"
+msgstr "Индивидуальные туры по Узбекистану"
+
+#: templates/index.html:140
+msgid "Large Group Tours"
+msgstr "Туры для больших групп"
+
+#: templates/index.html:141
+msgid "Small Group Tours"
+msgstr "Туры для малых групп"
+
+#: templates/index.html:142
+#, fuzzy
+#| msgid "Popular Tours"
+msgid "VIP Tours"
+msgstr "VIP Туры"
+
+#: templates/index.html:143
+msgid "Tours to Samarkand and Shakhrisabz"
+msgstr "Туры в Самарканд и Шахрисабз"
+
+#: templates/index.html:144
+msgid "Tours to Bukhara"
+msgstr "Туры в Бухару"
+
+#: templates/index.html:145
+msgid "Tours to Nukus and Khiva"
+msgstr "Туры в Нукус и Хиву"
+
+#: templates/index.html:146
+msgid "Tours in the Fergana Valley"
+msgstr "Туры по Ферганской долине"
+
+#: templates/index.html:147
+msgid "Tours to Tashkent and Chimgan"
+msgstr "Туры в Ташкент и Чимган"
+
+#: templates/index.html:148
+msgid "Tours to Nurata, Yurt Camps, and Aydarkul Lake"
+msgstr "Туры в Нурата, юртовые лагеря и озеро Айдаркуль"
+
+#: templates/index.html:149
+msgid "Tours to Southern Uzbekistan, including Termez"
+msgstr "Туры на юг Узбекистана, включая Термез"
+
+#: templates/index.html:150
+msgid "Horseback Riding Tours"
+msgstr "Конные прогулки"
+
+#: templates/index.html:152
+msgid "Learn More"
+msgstr "Узнать больше"
+
+#: templates/index.html:181
+msgid "The most famous circuits"
+msgstr "Самые знаменитые маршруты"
+
+#: templates/index.html:228
+msgid "Recent Gallery"
+msgstr "Недавняя галерея"
+
+#: templates/index.html:320
+msgid "Years Experience"
+msgstr "Годы опыта"
+
+#: templates/index.html:330
+msgid "No intermediary"
+msgstr "Без посредников"
+
+#: templates/index.html:340
+#, fuzzy
+msgid "Tailor-made tours"
+msgstr "Исследуйте туры"
+
+#: templates/index.html:350
+msgid "Local assistance"
+msgstr "Местная помощь"
+
+#: templates/index.html:384
+msgid "Traveler Reviews"
+msgstr "Отзывы путешественников"
+
+#: templates/main/about.html:24 templates/main/about.html:27
+#: templates/main/about.html:30 templates/main/destination_detail.html:31
+msgid "About"
+msgstr "О компании"
+
+#: templates/main/about.html:37
+msgid "Dear travelers"
+msgstr "Дорогие путешественники"
+
+#: templates/main/about.html:40
+msgid ""
+"Welcome to NEO TRIP, a travel agency born from the passion and dedication of "
+"a team that cherishes their homeland, Uzbekistan, and shares a deep "
+"fascination with the fabled Silk Road."
+msgstr ""
+"Добро пожаловать в NEO TRIP, туристическую компанию, возникшую из страсти и "
+"преданности команды, которая любит свою родину, Узбекистан, и испытывает "
+"глубокое восхищение легендарным Шелковым путём."
+
+#: templates/main/about.html:43
+msgid ""
+"Based in the city of Samarkand, we are proud to be a fully English-speaking "
+"agency with over 15 years of experience in curating unique and inspiring "
+"journeys."
+msgstr ""
+"Наш офис находится в городе Самарканд, и мы гордимся тем, что являемся "
+"полностью pусскоязычный агентством с более чем 15-летним опытом организации "
+"уникальных и вдохновляющих путешествий."
+
+#: templates/main/about.html:46
+msgid ""
+"Our mission is to offer you the opportunity to discover Uzbekistan and the "
+"wonders of Central Asia through tailor-made travel experiences."
+msgstr ""
+"Наша миссия — предоставить вам возможность открыть для себя Узбекистан и "
+"чудеса Центральной Азии через индивидуально подобранные туристические "
+"маршруты."
+
+#: templates/main/about.html:49
+msgid ""
+"With our signature program, Customized Uzbekistan, we create itineraries "
+"that are steeped in authenticity, carefully designed to align with your "
+"personal interests, pace, and preferences."
+msgstr ""
+"С нашей фирменной программой «Индивидуальный Узбекистан» мы создаем "
+"маршруты, насыщенные подлинностью, тщательно разработанные с учетом ваших "
+"личных интересов, темпа и предпочтений."
+
+#: templates/main/about.html:52
+msgid ""
+"Whether you're seeking cultural immersion, historical exploration, or "
+"breathtaking natural landscapes, we are here to guide you every step of the "
+"way."
+msgstr ""
+"Будь то культурное погружение, исторические исследования или захватывающие "
+"природные пейзажи, мы здесь, чтобы направлять вас на каждом шаге вашего "
+"путешествия."
+
+#: templates/main/about.html:55
+msgid ""
+"Share your travel aspirations with us, and together we'll craft the perfect "
+"journey, ensuring every detail is thoughtfully considered to bring your "
+"dream adventure to life."
+msgstr ""
+"Поделитесь с нами своими стремлениями в путешествиях, и вместе мы создадим "
+"идеальный маршрут, учитывая каждую деталь, чтобы воплотить ваше приключение "
+"мечты в реальность."
+
+#: templates/main/about.html:58
+msgid "Let us help you create memories that will last a lifetime."
+msgstr ""
+"Позвольте нам помочь вам создать воспоминания, которые останутся с вами на "
+"всю жизнь."
+
+#: templates/main/about.html:63
+msgid "Contact With Us"
+msgstr "Свяжитесь с нами"
+
+#: templates/main/about.html:72 templates/main/about.html:75
+#: templates/main/about.html:78 templates/main/about.html:81
+msgid "shape"
+msgstr "форма"
+
+#: templates/main/about.html:91
+msgid "Our team"
+msgstr ""
+
+#: templates/main/about.html:156 templates/main/contact.html:75
+msgid "Play Video"
+msgstr "Посмотреть видео"
+
+#: templates/main/about.html:165
+msgid "Leave a Comment"
+msgstr "Оставить комментарий"
+
+#: templates/main/about.html:168 templates/main/about.html:169
+#, fuzzy
+#| msgid "First Name"
+msgid "Full Name"
+msgstr "Имя"
+
+#: templates/main/about.html:173 templates/main/contact.html:116
+msgid "Message"
+msgstr "Сообщение"
+
+#: templates/main/about.html:174
+#, fuzzy
+#| msgid "Tour Completed"
+msgid "Your Comment"
+msgstr "Тур завершен"
+
+#: templates/main/about.html:186
+msgid "Post Comment"
+msgstr "Оставить комментарий"
+
+#: templates/main/about.html:202 templates/main/about.html:208
+#: templates/main/about.html:214 templates/main/about.html:220
+#: templates/main/about.html:226 templates/main/about.html:232
+#: templates/main/about.html:238 templates/main/about.html:244
+#: templates/main/about.html:250 templates/main/about.html:256
+#: templates/main/about.html:262
+msgid "Gallery Image"
+msgstr "Изображение галереи"
+
+#: templates/main/category_detail.html:23
+#, fuzzy
+#| msgid "Tour"
+msgid "Tours in"
+msgstr "Тур"
+
+#: templates/main/category_detail.html:42 templates/main/package_list.html:47
+msgid "Detail View"
+msgstr "Подробный просмотр"
+
+#: templates/main/category_detail.html:72 templates/main/package_list.html:79
+#: templates/post/blog-archive.html:68
+msgid "Next"
+msgstr "Далее"
+
+#: templates/main/category_detail.html:88
+#: templates/main/destination_detail.html:44
+#: templates/main/package_detail.html:65 templates/main/package_list.html:93
+msgid "Categories"
+msgstr "Категории"
+
+#: templates/main/contact.html:23
+msgid "Our Contact Information"
+msgstr "Наши контактные данные"
+
+#: templates/main/contact.html:32
+msgid "Our Address"
+msgstr "Наш адрес"
+
+#: templates/main/contact.html:43 templates/main/contact.html:112
+#: templates/main/contact.html:113
+msgid "Phone Number"
+msgstr "Номер телефона"
+
+#: templates/main/contact.html:55
+msgid "Email Address"
+msgstr "Адрес электронной почты"
+
+#: templates/main/contact.html:84
+msgid "Contact Us"
+msgstr "Свяжитесь с нами"
+
+#: templates/main/contact.html:97 templates/main/contact.html:98
+msgid "First Name"
+msgstr "Имя"
+
+#: templates/main/contact.html:102 templates/main/contact.html:103
+msgid "Last Name"
+msgstr "Фамилия"
+
+#: templates/main/contact.html:107
+msgid "Email"
+msgstr "Электронная почта"
+
+#: templates/main/contact.html:108
+msgid "Your Mail"
+msgstr "Ваша почта"
+
+#: templates/main/contact.html:117
+msgid "Your Message"
+msgstr "Ваше сообщение"
+
+#: templates/main/contact.html:122
+msgid "Send message"
+msgstr "Отправить сообщение"
+
+#: templates/main/destinations.html:22
+msgid "Popular destination"
+msgstr "Популярное направление"
+
+#: templates/main/destinations.html:83
+msgid "No destinations available."
+msgstr "Нет доступных направлений."
+
+#: templates/main/package_detail.html:48
+msgid "About this tour"
+msgstr "О данном туре"
+
+#: templates/main/package_detail.html:82
+msgid "Location"
+msgstr "Местоположение"
+
+#: templates/main/package_list.html:34
+msgid "image"
+msgstr "изображение"
+
+#: templates/main/package_list.html:39
+msgid "Rated 5.00 out of 5"
+msgstr "Оценка 5.00 из 5"
+
+#: templates/main/package_list.html:40
+msgid "Rated"
+msgstr "Оценено"
+
+#: templates/main/package_list.html:40
+msgid "out of 5 based on"
+msgstr "из 5 на основе"
+
+#: templates/main/package_list.html:40
+msgid "4.8 Rating"
+msgstr "Рейтинг 4.8"
+
+#: templates/main/package_list.html:42
+msgid "Rating"
+msgstr "Рейтинг"
+
+#: templates/post/blog-archive.html:27 templates/post/blog-single.html:25
+msgid "Blog Image"
+msgstr "Изображение блога"
+
+#: templates/post/blog-archive.html:31 templates/post/blog-single.html:29
+msgid "By Admin"
+msgstr "Администратор"
+
+#: templates/post/blog-archive.html:33
+msgid "Tour Guide"
+msgstr "Гид"
+
+#: templates/post/blog-archive.html:38
+msgid "Read More"
+msgstr "Читать далее"
+
+#: templates/post/blog-single.html:37
+msgid "Tags:"
+msgstr "Теги:"
+
+#: templates/post/blog-single.html:39
+msgid "Apartment"
+msgstr "Квартира"
+
+#: templates/post/blog-single.html:40
+msgid "Buyer"
+msgstr "Покупатель"
+
+#: templates/post/blog-single.html:41
+msgid "Modern"
+msgstr "Современный"
+
+#: templates/post/blog-single.html:42
+msgid "Luxury"
+msgstr "Роскошь"
+
+#: templates/post/blog-single.html:47
+msgid "Share:"
+msgstr "Поделиться:"
+
+#: templates/user/login.html:19
+msgid "Log in to your account"
+msgstr "Войдите в свой аккаунт"
+
+#: templates/user/login.html:24 templates/user/reset_password.html:20
+#, fuzzy
+msgid "Your email"
+msgstr "Ваша почта"
+
+#: templates/user/login.html:28
+msgid "Password"
+msgstr "Пароль"
+
+#: templates/user/login.html:32
+msgid "Log in"
+msgstr "Войти"
+
+#: templates/user/login.html:39
+msgid "Forget password?"
+msgstr "Забыли пароль?"
+
+#: templates/user/login.html:40
+#, fuzzy
+msgid "Don't have an account? "
+msgstr "Создать новый аккаунт"
+
+#: templates/user/login.html:40
+msgid "Sign up"
+msgstr "Зарегистрироваться"
+
+#: templates/user/my_orders.html:13 templates/user/my_orders.html:18
+#: templates/user/my_orders.html:99
+msgid "My Orders"
+msgstr "Мои заказы"
+
+#: templates/user/my_orders.html:111
+msgid "Product ID"
+msgstr "ID товара"
+
+#: templates/user/my_orders.html:112
+msgid "Price"
+msgstr "Цена"
+
+#: templates/user/my_orders.html:113
+msgid "Status"
+msgstr "Статус"
+
+#: templates/user/my_orders.html:114
+msgid "Date"
+msgstr "Дата"
+
+#: templates/user/my_orders.html:138
+msgid "Go to payment"
+msgstr "Перейти к оплате"
+
+#: templates/user/my_orders.html:143
+msgid "Total"
+msgstr "Итого"
+
+#: templates/user/reset_password.html:15
+#, fuzzy
+#| msgid "Forget password?"
+msgid "Reset your password"
+msgstr "Забыли пароль?"
+
+#: templates/user/reset_password.html:24
+msgid "Send Reset Link"
+msgstr "Отправить ссылку сброса"
+
+#: templates/user/reset_password.html:31
+msgid "Return to Login"
+msgstr "Вернуться к входу"
+
+#: templates/user/reset_password_complete.html:28
+msgid "Password Reset Successful"
+msgstr "Сброс пароля прошел успешно"
+
+#: templates/user/reset_password_complete.html:29
+msgid ""
+"Your password has been successfully reset. You can now log in with your new "
+"password."
+msgstr "Ваш пароль успешно сброшен. Теперь вы можете войти с новым паролем."
+
+#: templates/user/reset_password_complete.html:30
+msgid "Log In"
+msgstr "Войти"
+
+#: templates/user/reset_password_confirm.html:19
+msgid "Reset Your Password"
+msgstr "Сбросьте свой пароль"
+
+#: templates/user/reset_password_confirm.html:24
+#, fuzzy
+#| msgid "Forget password?"
+msgid "New Password"
+msgstr "Забыли пароль?"
+
+#: templates/user/reset_password_confirm.html:28
+#, fuzzy
+#| msgid "Forget password?"
+msgid "Confirm Password"
+msgstr "Забыли пароль?"
+
+#: templates/user/reset_password_confirm.html:32
+#, fuzzy
+#| msgid "Forget password?"
+msgid "Reset Password"
+msgstr "Забыли пароль?"
+
+#: templates/user/reset_password_confirm.html:47
+#: templates/user/reset_password_sent.html:29
+msgid "Back to Login"
+msgstr "Вернуться к входу"
+
+#: templates/user/reset_password_sent.html:27
+msgid "Check your email!"
+msgstr "Проверьте свою электронную почту!"
+
+#: templates/user/reset_password_sent.html:28
+msgid ""
+"An email has been sent to your inbox with instructions to reset your "
+"password."
+msgstr ""
+"На ваш почтовый ящик было отправлено письмо с инструкциями по сбросу пароля."
+
+#: user/models.py:12
+msgid "first name"
+msgstr "имя"
+
+#: user/models.py:13
+msgid "last name"
+msgstr "фамилия"
+
+#: user/models.py:14
+msgid "email address"
+msgstr "адрес электронной почты"
+
+#: user/models.py:17
+msgid "username"
+msgstr "имя пользователя"
+
+#: user/models.py:21
+msgid "Required. 150 characters or fewer. Letters, digits and @/./+/-/_ only."
+msgstr ""
+"Обязательно. Не более 150 символов. Только буквы, цифры и символы @/./+/-/_."
+
+#: user/models.py:25
+msgid "A user with that username already exists."
+msgstr "Пользователь с таким именем уже существует."
+
+#: venv/lib/python3.10/site-packages/bootstrap4/components.py:17
+#: venv/lib/python3.10/site-packages/bootstrap4/templates/bootstrap4/form_errors.html:3
+#: venv/lib/python3.10/site-packages/bootstrap4/templates/bootstrap4/messages.html:4
+msgid "close"
+msgstr "закрыть"
+
+#: venv/lib/python3.10/site-packages/ckeditor_uploader/forms.py:6
+#, fuzzy
+#| msgid "Search"
+msgid "Search files"
+msgstr "Поиск"
+
+#: venv/lib/python3.10/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:5
+msgid "Select an image to embed"
+msgstr "Выберите изображение для вставки"
+
+#: venv/lib/python3.10/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:27
+msgid "Browse for the image you want, then click 'Embed Image' to continue..."
+msgstr ""
+"Найдите нужное изображение, затем нажмите «Встроить изображение», чтобы "
+"продолжить..."
+
+#: venv/lib/python3.10/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:29
+msgid ""
+"No images found. Upload images using the 'Image Button' dialog's 'Upload' "
+"tab."
+msgstr ""
+"Изображения не найдены. Загрузите изображения с помощью вкладки «Загрузить» "
+"диалогового окна «Кнопка изображения»."
+
+#: venv/lib/python3.10/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:50
+#, fuzzy
+#| msgid "Image"
+msgid "Images in: "
+msgstr "Изображение"
+
+#: venv/lib/python3.10/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:62
+#: venv/lib/python3.10/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:80
+#, fuzzy
+#| msgid "Image"
+msgid "Embed Image"
+msgstr "Изображение"
+
+#: venv/lib/python3.10/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:146
+#, fuzzy
+#| msgid "Play Video"
+msgid "Play Slideshow"
+msgstr "Посмотреть видео"
+
+#: venv/lib/python3.10/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:147
+msgid "Pause Slideshow"
+msgstr "Пауза слайд-шоу"
+
+#: venv/lib/python3.10/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:148
+msgid "&lsaquo; Previous Photo"
+msgstr "Предыдущее фото"
+
+#: venv/lib/python3.10/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:149
+msgid "Next Photo &rsaquo;"
+msgstr "Следующее фото"
+
+#: venv/lib/python3.10/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:150
+msgid "Next &rsaquo;"
+msgstr "Следующий"
+
+#: venv/lib/python3.10/site-packages/ckeditor_uploader/templates/ckeditor/browse.html:151
+msgid "&lsaquo; Prev"
+msgstr "Предыдущая"
+
+#: venv/lib/python3.10/site-packages/django/contrib/messages/apps.py:15
+msgid "Messages"
+msgstr "Сообщения"
+
+#: venv/lib/python3.10/site-packages/django/contrib/sitemaps/apps.py:8
+msgid "Site Maps"
+msgstr "Карты сайта"
+
+#: venv/lib/python3.10/site-packages/django/contrib/staticfiles/apps.py:9
+msgid "Static Files"
+msgstr "Статические файлы"
+
+#: venv/lib/python3.10/site-packages/django/contrib/syndication/apps.py:7
+msgid "Syndication"
+msgstr "Синдикация"
+
+#. Translators: String used to replace omitted page numbers in elided page
+#. range generated by paginators, e.g. [1, 2, '…', 5, 6, 7, '…', 9, 10].
+#: venv/lib/python3.10/site-packages/django/core/paginator.py:30
+msgid "…"
+msgstr "…"
+
+#: venv/lib/python3.10/site-packages/django/core/paginator.py:50
+msgid "That page number is not an integer"
+msgstr "Номер страницы не является целым числом"
+
+#: venv/lib/python3.10/site-packages/django/core/paginator.py:52
+msgid "That page number is less than 1"
+msgstr "Номер страницы меньше 1"
+
+#: venv/lib/python3.10/site-packages/django/core/paginator.py:54
+msgid "That page contains no results"
+msgstr "На этой странице нет результатов"
+
+#: venv/lib/python3.10/site-packages/django/core/validators.py:22
+msgid "Enter a valid value."
+msgstr "Введите допустимое значение."
+
+#: venv/lib/python3.10/site-packages/django/core/validators.py:104
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:752
+msgid "Enter a valid URL."
+msgstr "Введите допустимый URL."
+
+#: venv/lib/python3.10/site-packages/django/core/validators.py:165
+msgid "Enter a valid integer."
+msgstr "Введите допустимое целое число."
+
+#: venv/lib/python3.10/site-packages/django/core/validators.py:176
+msgid "Enter a valid email address."
+msgstr "Введите допустимый адрес электронной почты."
+
+#. Translators: "letters" means latin letters: a-z and A-Z.
+#: venv/lib/python3.10/site-packages/django/core/validators.py:259
+msgid ""
+"Enter a valid “slug” consisting of letters, numbers, underscores or hyphens."
+msgstr ""
+"Введите допустимый «слаг», состоящий из букв, цифр, символов подчеркивания "
+"или дефисов."
+
+#: venv/lib/python3.10/site-packages/django/core/validators.py:267
+msgid ""
+"Enter a valid “slug” consisting of Unicode letters, numbers, underscores, or "
+"hyphens."
+msgstr ""
+"Введите допустимый «слаг», состоящий из символов Unicode, цифр, символов "
+"подчеркивания или дефисов."
+
+#: venv/lib/python3.10/site-packages/django/core/validators.py:279
+#: venv/lib/python3.10/site-packages/django/core/validators.py:287
+#: venv/lib/python3.10/site-packages/django/core/validators.py:316
+msgid "Enter a valid IPv4 address."
+msgstr "Введите допустимый IPv4-адрес."
+
+#: venv/lib/python3.10/site-packages/django/core/validators.py:296
+#: venv/lib/python3.10/site-packages/django/core/validators.py:317
+msgid "Enter a valid IPv6 address."
+msgstr "Введите допустимый IPv6-адрес."
+
+#: venv/lib/python3.10/site-packages/django/core/validators.py:308
+#: venv/lib/python3.10/site-packages/django/core/validators.py:315
+msgid "Enter a valid IPv4 or IPv6 address."
+msgstr "Введите допустимый IPv4 или IPv6-адрес."
+
+#: venv/lib/python3.10/site-packages/django/core/validators.py:351
+msgid "Enter only digits separated by commas."
+msgstr "Введите только цифры, разделенные запятыми."
+
+#: venv/lib/python3.10/site-packages/django/core/validators.py:357
+#, python-format
+msgid "Ensure this value is %(limit_value)s (it is %(show_value)s)."
+msgstr "Убедитесь, что значение равно %(limit_value)s (сейчас %(show_value)s)."
+
+#: venv/lib/python3.10/site-packages/django/core/validators.py:392
+#, python-format
+msgid "Ensure this value is less than or equal to %(limit_value)s."
+msgstr "Убедитесь, что значение меньше или равно %(limit_value)s."
+
+#: venv/lib/python3.10/site-packages/django/core/validators.py:401
+#, python-format
+msgid "Ensure this value is greater than or equal to %(limit_value)s."
+msgstr "Убедитесь, что значение больше или равно %(limit_value)s."
+
+#: venv/lib/python3.10/site-packages/django/core/validators.py:410
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s."
+msgstr "Убедитесь, что значение кратно шагу %(limit_value)s."
+
+#: venv/lib/python3.10/site-packages/django/core/validators.py:420
+#, python-format
+msgid ""
+"Ensure this value has at least %(limit_value)d character (it has "
+"%(show_value)d)."
+msgid_plural ""
+"Ensure this value has at least %(limit_value)d characters (it has "
+"%(show_value)d)."
+msgstr[0] ""
+"Убедитесь, что значение содержит не менее %(limit_value)d символа (сейчас "
+"%(show_value)d)."
+msgstr[1] ""
+"Убедитесь, что значение содержит не менее %(limit_value)d символов (сейчас "
+"%(show_value)d)."
+
+#: venv/lib/python3.10/site-packages/django/core/validators.py:438
+#, python-format
+msgid ""
+"Ensure this value has at most %(limit_value)d character (it has "
+"%(show_value)d)."
+msgid_plural ""
+"Ensure this value has at most %(limit_value)d characters (it has "
+"%(show_value)d)."
+msgstr[0] ""
+"Убедитесь, что значение содержит не более %(limit_value)d символа (сейчас "
+"%(show_value)d)."
+msgstr[1] ""
+"Убедитесь, что значение содержит не более %(limit_value)d символов (сейчас "
+"%(show_value)d)."
+
+#: venv/lib/python3.10/site-packages/django/core/validators.py:461
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:347
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:386
+msgid "Enter a number."
+msgstr "Введите число."
+
+#: venv/lib/python3.10/site-packages/django/core/validators.py:463
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit in total."
+msgid_plural "Ensure that there are no more than %(max)s digits in total."
+msgstr[0] "Убедитесь, что всего не более %(max)s цифры."
+msgstr[1] "Убедитесь, что всего не более %(max)s цифр."
+
+#: venv/lib/python3.10/site-packages/django/core/validators.py:468
+#, python-format
+msgid "Ensure that there are no more than %(max)s decimal place."
+msgid_plural "Ensure that there are no more than %(max)s decimal places."
+msgstr[0] "Убедитесь, что не более %(max)s десятичного знака."
+msgstr[1] "Убедитесь, что не более %(max)s десятичных знаков."
+
+#: venv/lib/python3.10/site-packages/django/core/validators.py:473
+#, fuzzy, python-format
+#| msgid "Ensure that there are no more than %(max)s digit in total."
+#| msgid_plural "Ensure that there are no more than %(max)s digits in total."
+msgid ""
+"Ensure that there are no more than %(max)s digit before the decimal point."
+msgid_plural ""
+"Ensure that there are no more than %(max)s digits before the decimal point."
+msgstr[0] "Убедитесь, что всего не более %(max)s цифры."
+msgstr[1] "Убедитесь, что всего не более %(max)s цифр."
+
+#: venv/lib/python3.10/site-packages/django/core/validators.py:544
+#, python-format
+msgid ""
+"File extension “%(extension)s” is not allowed. Allowed extensions are: "
+"%(allowed_extensions)s."
+msgstr ""
+"Расширение файла «%(extension)s» не разрешено. Разрешенные расширения: "
+"%(allowed_extensions)s."
+
+#: venv/lib/python3.10/site-packages/django/core/validators.py:605
+msgid "Null characters are not allowed."
+msgstr "Нулевые символы не допускаются."
+
+#: venv/lib/python3.10/site-packages/django/db/models/base.py:1423
+#: venv/lib/python3.10/site-packages/django/forms/models.py:893
+msgid "and"
+msgstr "и"
+
+#: venv/lib/python3.10/site-packages/django/db/models/base.py:1425
+#, python-format
+msgid "%(model_name)s with this %(field_labels)s already exists."
+msgstr "%(model_name)s с этим %(field_labels)s уже существует."
+
+#: venv/lib/python3.10/site-packages/django/db/models/constraints.py:17
+#, python-format
+msgid "Constraint “%(name)s” is violated."
+msgstr "Ограничение «%(name)s» нарушено."
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:128
+#, python-format
+msgid "Value %(value)r is not a valid choice."
+msgstr "Значение %(value)r не является допустимым выбором."
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:129
+msgid "This field cannot be null."
+msgstr "Это поле не может быть пустым (null)."
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:130
+msgid "This field cannot be blank."
+msgstr "Это поле не может быть пустым."
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:131
+#, python-format
+msgid "%(model_name)s with this %(field_label)s already exists."
+msgstr "%(model_name)s с этим %(field_label)s уже существует."
+
+#. Translators: The 'lookup_type' is one of 'date', 'year' or
+#. 'month'. Eg: "Title must be unique for pub_date year"
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:135
+#, python-format
+msgid ""
+"%(field_label)s must be unique for %(date_field_label)s %(lookup_type)s."
+msgstr ""
+"%(field_label)s должно быть уникальным для %(date_field_label)s "
+"%(lookup_type)s."
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:173
+#, python-format
+msgid "Field of type: %(field_type)s"
+msgstr "Поле типа: %(field_type)s"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1094
+#, python-format
+msgid "“%(value)s” value must be either True or False."
+msgstr "Значение «%(value)s» должно быть либо True, либо False."
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1095
+#, python-format
+msgid "“%(value)s” value must be either True, False, or None."
+msgstr "Значение «%(value)s» должно быть либо True, False, либо None."
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1097
+msgid "Boolean (Either True or False)"
+msgstr "Логическое значение (True или False)"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1147
+#, python-format
+msgid "String (up to %(max_length)s)"
+msgstr "Строка (до %(max_length)s символов)"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1149
+msgid "String (unlimited)"
+msgstr "Строка (неограниченная длина)"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1253
+msgid "Comma-separated integers"
+msgstr "Целые числа, разделенные запятыми"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1354
+#, python-format
+msgid ""
+"“%(value)s” value has an invalid date format. It must be in YYYY-MM-DD "
+"format."
+msgstr ""
+"Значение «%(value)s» имеет недопустимый формат даты. Оно должно быть в "
+"формате ГГГГ-ММ-ДД."
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1358
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1493
+#, python-format
+msgid ""
+"“%(value)s” value has the correct format (YYYY-MM-DD) but it is an invalid "
+"date."
+msgstr ""
+"Значение «%(value)s» имеет правильный формат (ГГГГ-ММ-ДД), но это "
+"недопустимая дата."
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1362
+msgid "Date (without time)"
+msgstr "Дата (без времени)"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1489
+#, python-format
+msgid ""
+"“%(value)s” value has an invalid format. It must be in YYYY-MM-DD HH:MM[:ss[."
+"uuuuuu]][TZ] format."
+msgstr ""
+"Значение «%(value)s» имеет недопустимый формат. Оно должно быть в формате "
+"ГГГГ-ММ-ДД ЧЧ:ММ[:СС[.uuuuuu]][TZ]."
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1497
+#, python-format
+msgid ""
+"“%(value)s” value has the correct format (YYYY-MM-DD HH:MM[:ss[.uuuuuu]]"
+"[TZ]) but it is an invalid date/time."
+msgstr ""
+"Значение «%(value)s» имеет правильный формат (ГГГГ-ММ-ДД ЧЧ:ММ[:СС[.uuuuuu]]"
+"[TZ]), но это недопустимая дата/время."
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1502
+msgid "Date (with time)"
+msgstr "Дата (с временем)"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1626
+#, python-format
+msgid "“%(value)s” value must be a decimal number."
+msgstr "Значение «%(value)s» должно быть десятичным числом."
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1628
+msgid "Decimal number"
+msgstr "Десятичное число"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1789
+#, python-format
+msgid ""
+"“%(value)s” value has an invalid format. It must be in [DD] [[HH:]MM:]ss[."
+"uuuuuu] format."
+msgstr ""
+"Значение «%(value)s» имеет неверный формат. Оно должно быть в формате [ДД] "
+"[[ЧЧ:]ММ:]СС[.uuuuuu]."
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1793
+msgid "Duration"
+msgstr "Длительность"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1845
+msgid "Email address"
+msgstr "Адрес электронной почты"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1870
+msgid "File path"
+msgstr "Путь к файлу"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1948
+#, python-format
+msgid "“%(value)s” value must be a float."
+msgstr "Значение «%(value)s» должно быть числом с плавающей точкой."
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1950
+msgid "Floating point number"
+msgstr "Число с плавающей точкой"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1990
+#, python-format
+msgid "“%(value)s” value must be an integer."
+msgstr "Значение «%(value)s» должно быть целым числом."
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:1992
+msgid "Integer"
+msgstr "Целое число"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:2088
+msgid "Big (8 byte) integer"
+msgstr "Большое целое число (8 байт)"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:2105
+msgid "Small integer"
+msgstr "Малое целое число"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:2113
+msgid "IPv4 address"
+msgstr "IPv4 адрес"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:2144
+msgid "IP address"
+msgstr "IP адрес"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:2237
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:2238
+#, python-format
+msgid "“%(value)s” value must be either None, True or False."
+msgstr "Значение «%(value)s» должно быть либо None, либо True, либо False."
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:2240
+msgid "Boolean (Either True, False or None)"
+msgstr "Логическое значение (True, False или None)"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:2291
+msgid "Positive big integer"
+msgstr "Положительное большое целое число"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:2306
+msgid "Positive integer"
+msgstr "Положительное целое число"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:2321
+msgid "Positive small integer"
+msgstr "Положительное малое целое число"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:2337
+#, python-format
+msgid "Slug (up to %(max_length)s)"
+msgstr "Слаг (до %(max_length)s символов)"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:2373
+msgid "Text"
+msgstr "Текст"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:2448
+#, python-format
+msgid ""
+"“%(value)s” value has an invalid format. It must be in HH:MM[:ss[.uuuuuu]] "
+"format."
+msgstr ""
+"Значение «%(value)s» имеет неверный формат. Оно должно быть в формате ЧЧ:ММ[:"
+"СС[.uuuuuu]]."
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:2452
+#, python-format
+msgid ""
+"“%(value)s” value has the correct format (HH:MM[:ss[.uuuuuu]]) but it is an "
+"invalid time."
+msgstr ""
+"Значение «%(value)s» имеет правильный формат (ЧЧ:ММ[:СС[.uuuuuu]]), но это "
+"недопустимое время."
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:2456
+msgid "Time"
+msgstr "Время"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:2564
+msgid "URL"
+msgstr "URL"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:2588
+msgid "Raw binary data"
+msgstr "Сырые бинарные данные"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:2653
+#, python-format
+msgid "“%(value)s” is not a valid UUID."
+msgstr "«%(value)s» не является допустимым UUID."
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/__init__.py:2655
+msgid "Universally unique identifier"
+msgstr "Универсальный уникальный идентификатор"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/files.py:232
+msgid "File"
+msgstr "Файл"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/files.py:393
+msgid "Image"
+msgstr "Изображение"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/json.py:26
+msgid "A JSON object"
+msgstr "Объект JSON"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/json.py:28
+msgid "Value must be valid JSON."
+msgstr "Значение должно быть допустимым JSON."
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/related.py:919
+#, python-format
+msgid "%(model)s instance with %(field)s %(value)r does not exist."
+msgstr "Экземпляр %(model)s с %(field)s %(value)r не существует."
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/related.py:921
+msgid "Foreign Key (type determined by related field)"
+msgstr "Внешний ключ (тип определяется связанным полем)"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/related.py:1212
+msgid "One-to-one relationship"
+msgstr "Связь один-к-одному"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/related.py:1269
+#, python-format
+msgid "%(from)s-%(to)s relationship"
+msgstr "Связь %(from)s-%(to)s"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/related.py:1271
+#, python-format
+msgid "%(from)s-%(to)s relationships"
+msgstr "Связи %(from)s-%(to)s"
+
+#: venv/lib/python3.10/site-packages/django/db/models/fields/related.py:1319
+msgid "Many-to-many relationship"
+msgstr "Связь многие-ко-многим"
+
+#. Translators: If found as last label character, these punctuation
+#. characters will prevent the default label_suffix to be appended to the label
+#: venv/lib/python3.10/site-packages/django/forms/boundfield.py:184
+msgid ":?.!"
+msgstr ":?.!"
+
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:91
+msgid "This field is required."
+msgstr "Это поле обязательно для заполнения."
+
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:298
+msgid "Enter a whole number."
+msgstr "Введите целое число."
+
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:467
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:1241
+msgid "Enter a valid date."
+msgstr "Введите допустимую дату."
+
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:490
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:1242
+msgid "Enter a valid time."
+msgstr "Введите допустимое время."
+
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:517
+msgid "Enter a valid date/time."
+msgstr "Введите допустимые дату/время."
+
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:551
+msgid "Enter a valid duration."
+msgstr "Введите допустимую длительность."
+
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:552
+#, python-brace-format
+msgid "The number of days must be between {min_days} and {max_days}."
+msgstr "Количество дней должно быть в пределах от {min_days} до {max_days}."
+
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:621
+msgid "No file was submitted. Check the encoding type on the form."
+msgstr "Файл не был отправлен. Проверьте тип кодировки формы."
+
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:622
+msgid "No file was submitted."
+msgstr "Файл не был отправлен."
+
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:623
+msgid "The submitted file is empty."
+msgstr "Отправленный файл пуст."
+
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:625
+#, python-format
+msgid "Ensure this filename has at most %(max)d character (it has %(length)d)."
+msgid_plural ""
+"Ensure this filename has at most %(max)d characters (it has %(length)d)."
+msgstr[0] ""
+"Убедитесь, что имя файла содержит не более %(max)d символов (сейчас "
+"%(length)d)."
+msgstr[1] ""
+"Убедитесь, что имя файла содержит не более %(max)d символов (сейчас "
+"%(length)d)."
+
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:630
+msgid "Please either submit a file or check the clear checkbox, not both."
+msgstr ""
+"Пожалуйста, либо отправьте файл, либо отметьте флажок очистки, но не оба "
+"варианта."
+
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:694
+#: venv/lib/python3.10/site-packages/sorl/thumbnail/fields.py:47
+msgid ""
+"Upload a valid image. The file you uploaded was either not an image or a "
+"corrupted image."
+msgstr ""
+"Загрузите допустимое изображение. Загруженный файл либо не является "
+"изображением, либо поврежден."
+
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:857
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:949
+#: venv/lib/python3.10/site-packages/django/forms/models.py:1566
+#, python-format
+msgid "Select a valid choice. %(value)s is not one of the available choices."
+msgstr ""
+"Выберите допустимый вариант. %(value)s не является одним из доступных "
+"вариантов."
+
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:951
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:1070
+#: venv/lib/python3.10/site-packages/django/forms/models.py:1564
+msgid "Enter a list of values."
+msgstr "Введите список значений."
+
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:1071
+msgid "Enter a complete value."
+msgstr "Введите полное значение."
+
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:1310
+msgid "Enter a valid UUID."
+msgstr "Введите допустимый UUID."
+
+#: venv/lib/python3.10/site-packages/django/forms/fields.py:1340
+msgid "Enter a valid JSON."
+msgstr "Введите допустимый JSON."
+
+#. Translators: This is the default suffix added to form field labels
+#: venv/lib/python3.10/site-packages/django/forms/forms.py:98
+msgid ":"
+msgstr ":"
+
+#: venv/lib/python3.10/site-packages/django/forms/forms.py:244
+#: venv/lib/python3.10/site-packages/django/forms/forms.py:328
+#, python-format
+msgid "(Hidden field %(name)s) %(error)s"
+msgstr "(Скрытое поле %(name)s) %(error)s"
+
+#: venv/lib/python3.10/site-packages/django/forms/formsets.py:63
+#, python-format
+msgid ""
+"ManagementForm data is missing or has been tampered with. Missing fields: "
+"%(field_names)s. You may need to file a bug report if the issue persists."
+msgstr ""
+"Данные ManagementForm отсутствуют или были изменены. Отсутствуют поля: "
+"%(field_names)s. Возможно, вам нужно подать отчет об ошибке, если проблема "
+"сохраняется."
+
+#: venv/lib/python3.10/site-packages/django/forms/formsets.py:67
+#, python-format
+msgid "Please submit at most %(num)d form."
+msgid_plural "Please submit at most %(num)d forms."
+msgstr[0] "Отправьте не более %(num)d формы."
+msgstr[1] "Отправьте не более %(num)d форм."
+
+#: venv/lib/python3.10/site-packages/django/forms/formsets.py:72
+#, python-format
+msgid "Please submit at least %(num)d form."
+msgid_plural "Please submit at least %(num)d forms."
+msgstr[0] "Отправьте как минимум %(num)d форму."
+msgstr[1] "Отправьте как минимум %(num)d формы."
+
+#: venv/lib/python3.10/site-packages/django/forms/formsets.py:484
+#: venv/lib/python3.10/site-packages/django/forms/formsets.py:491
+msgid "Order"
+msgstr "Порядок"
+
+#: venv/lib/python3.10/site-packages/django/forms/formsets.py:499
+msgid "Delete"
+msgstr "Удалить"
+
+#: venv/lib/python3.10/site-packages/django/forms/models.py:886
+#, python-format
+msgid "Please correct the duplicate data for %(field)s."
+msgstr "Исправьте дублирующиеся данные для %(field)s."
+
+#: venv/lib/python3.10/site-packages/django/forms/models.py:891
+#, python-format
+msgid "Please correct the duplicate data for %(field)s, which must be unique."
+msgstr ""
+"Исправьте дублирующиеся данные для %(field)s, которые должны быть "
+"уникальными."
+
+#: venv/lib/python3.10/site-packages/django/forms/models.py:898
+#, python-format
+msgid ""
+"Please correct the duplicate data for %(field_name)s which must be unique "
+"for the %(lookup)s in %(date_field)s."
+msgstr ""
+"Исправьте дублирующиеся данные для %(field_name)s, которые должны быть "
+"уникальными для %(lookup)s в %(date_field)s."
+
+#: venv/lib/python3.10/site-packages/django/forms/models.py:907
+msgid "Please correct the duplicate values below."
+msgstr "Исправьте дублирующиеся значения ниже."
+
+#: venv/lib/python3.10/site-packages/django/forms/models.py:1338
+msgid "The inline value did not match the parent instance."
+msgstr "Встроенное значение не соответствует экземпляру родителя."
+
+#: venv/lib/python3.10/site-packages/django/forms/models.py:1429
+msgid "Select a valid choice. That choice is not one of the available choices."
+msgstr "Выберите допустимый вариант. Этот вариант недоступен."
+
+#: venv/lib/python3.10/site-packages/django/forms/models.py:1568
+#, python-format
+msgid "“%(pk)s” is not a valid value."
+msgstr "«%(pk)s» не является допустимым значением."
+
+#: venv/lib/python3.10/site-packages/django/forms/utils.py:226
+#, python-format
+msgid ""
+"%(datetime)s couldn’t be interpreted in time zone %(current_timezone)s; it "
+"may be ambiguous or it may not exist."
+msgstr ""
+"Дата и время %(datetime)s не могут быть интерпретированы в часовом поясе "
+"%(current_timezone)s; возможно, они неоднозначны или не существуют."
+
+#: venv/lib/python3.10/site-packages/django/forms/widgets.py:463
+msgid "Clear"
+msgstr "Очистить"
+
+#: venv/lib/python3.10/site-packages/django/forms/widgets.py:464
+msgid "Currently"
+msgstr "Текущее значение"
+
+#: venv/lib/python3.10/site-packages/django/forms/widgets.py:465
+msgid "Change"
+msgstr "Изменить"
+
+#: venv/lib/python3.10/site-packages/django/forms/widgets.py:794
+msgid "Unknown"
+msgstr "Неизвестно"
+
+#: venv/lib/python3.10/site-packages/django/forms/widgets.py:795
+msgid "Yes"
+msgstr "Да"
+
+#: venv/lib/python3.10/site-packages/django/forms/widgets.py:796
+msgid "No"
+msgstr "Нет"
+
+#. Translators: Please do not add spaces around commas.
+#: venv/lib/python3.10/site-packages/django/template/defaultfilters.py:861
+msgid "yes,no,maybe"
+msgstr "да,нет,возможно"
+
+#: venv/lib/python3.10/site-packages/django/template/defaultfilters.py:891
+#: venv/lib/python3.10/site-packages/django/template/defaultfilters.py:908
+#, python-format
+msgid "%(size)d byte"
+msgid_plural "%(size)d bytes"
+msgstr[0] "%(size)d байт"
+msgstr[1] "%(size)d байта"
+
+#: venv/lib/python3.10/site-packages/django/template/defaultfilters.py:910
+#, python-format
+msgid "%s KB"
+msgstr "%s КБ"
+
+#: venv/lib/python3.10/site-packages/django/template/defaultfilters.py:912
+#, python-format
+msgid "%s MB"
+msgstr "%s МБ"
+
+#: venv/lib/python3.10/site-packages/django/template/defaultfilters.py:914
+#, python-format
+msgid "%s GB"
+msgstr "%s ГБ"
+
+#: venv/lib/python3.10/site-packages/django/template/defaultfilters.py:916
+#, python-format
+msgid "%s TB"
+msgstr "%s ТБ"
+
+#: venv/lib/python3.10/site-packages/django/template/defaultfilters.py:918
+#, python-format
+msgid "%s PB"
+msgstr "%s ПБ"
+
+#: venv/lib/python3.10/site-packages/django/utils/dateformat.py:73
+msgid "p.m."
+msgstr "после полудня"
+
+#: venv/lib/python3.10/site-packages/django/utils/dateformat.py:74
+msgid "a.m."
+msgstr "до полудня"
+
+#: venv/lib/python3.10/site-packages/django/utils/dateformat.py:79
+msgid "PM"
+msgstr "ПП"
+
+#: venv/lib/python3.10/site-packages/django/utils/dateformat.py:80
+msgid "AM"
+msgstr "ДП"
+
+#: venv/lib/python3.10/site-packages/django/utils/dateformat.py:152
+msgid "midnight"
+msgstr "полночь"
+
+#: venv/lib/python3.10/site-packages/django/utils/dateformat.py:154
+msgid "noon"
+msgstr "полдень"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:7
+msgid "Monday"
+msgstr "Понедельник"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:8
+msgid "Tuesday"
+msgstr "Вторник"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:9
+msgid "Wednesday"
+msgstr "Среда"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:10
+msgid "Thursday"
+msgstr "Четверг"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:11
+msgid "Friday"
+msgstr "Пятница"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:12
+msgid "Saturday"
+msgstr "Суббота"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:13
+msgid "Sunday"
+msgstr "Воскресенье"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:16
+msgid "Mon"
+msgstr "Пн"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:17
+msgid "Tue"
+msgstr "Вт"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:18
+msgid "Wed"
+msgstr "Ср"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:19
+msgid "Thu"
+msgstr "Чт"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:20
+msgid "Fri"
+msgstr "Пт"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:21
+msgid "Sat"
+msgstr "Сб"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:22
+msgid "Sun"
+msgstr "Вс"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:25
+msgid "January"
+msgstr "Январь"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:26
+msgid "February"
+msgstr "Февраль"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:27
+msgid "March"
+msgstr "Март"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:28
+msgid "April"
+msgstr "Апрель"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:29
+msgid "May"
+msgstr "Май"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:30
+msgid "June"
+msgstr "Июнь"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:31
+msgid "July"
+msgstr "Июль"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:32
+msgid "August"
+msgstr "Август"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:33
+msgid "September"
+msgstr "Сентябрь"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:34
+msgid "October"
+msgstr "Октябрь"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:35
+msgid "November"
+msgstr "Ноябрь"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:36
+msgid "December"
+msgstr "Декабрь"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:39
+msgid "jan"
+msgstr "янв"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:40
+msgid "feb"
+msgstr "фев"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:41
+msgid "mar"
+msgstr "мар"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:42
+msgid "apr"
+msgstr "апр"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:43
+msgid "may"
+msgstr "май"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:44
+msgid "jun"
+msgstr "июн"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:45
+msgid "jul"
+msgstr "июл"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:46
+msgid "aug"
+msgstr "авг"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:47
+msgid "sep"
+msgstr "сен"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:48
+msgid "oct"
+msgstr "окт"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:49
+msgid "nov"
+msgstr "ноя"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:50
+msgid "dec"
+msgstr "дек"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:53
+msgctxt "abbrev. month"
+msgid "Jan."
+msgstr "янв."
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:54
+msgctxt "abbrev. month"
+msgid "Feb."
+msgstr "фев."
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:55
+msgctxt "abbrev. month"
+msgid "March"
+msgstr "март"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:56
+msgctxt "abbrev. month"
+msgid "April"
+msgstr "апр."
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:57
+msgctxt "abbrev. month"
+msgid "May"
+msgstr "май"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:58
+msgctxt "abbrev. month"
+msgid "June"
+msgstr "июн."
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:59
+msgctxt "abbrev. month"
+msgid "July"
+msgstr "июл."
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:60
+msgctxt "abbrev. month"
+msgid "Aug."
+msgstr "авг."
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:61
+msgctxt "abbrev. month"
+msgid "Sept."
+msgstr "сен."
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:62
+msgctxt "abbrev. month"
+msgid "Oct."
+msgstr "окт."
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:63
+msgctxt "abbrev. month"
+msgid "Nov."
+msgstr "ноя."
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:64
+msgctxt "abbrev. month"
+msgid "Dec."
+msgstr "дек."
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:67
+msgctxt "alt. month"
+msgid "January"
+msgstr "Январь"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:68
+msgctxt "alt. month"
+msgid "February"
+msgstr "Февраль"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:69
+msgctxt "alt. month"
+msgid "March"
+msgstr "Март"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:70
+msgctxt "alt. month"
+msgid "April"
+msgstr "Апрель"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:71
+msgctxt "alt. month"
+msgid "May"
+msgstr "Май"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:72
+msgctxt "alt. month"
+msgid "June"
+msgstr "Июнь"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:73
+msgctxt "alt. month"
+msgid "July"
+msgstr "Июль"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:74
+msgctxt "alt. month"
+msgid "August"
+msgstr "Август"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:75
+msgctxt "alt. month"
+msgid "September"
+msgstr "Сентябрь"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:76
+msgctxt "alt. month"
+msgid "October"
+msgstr "Октябрь"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:77
+msgctxt "alt. month"
+msgid "November"
+msgstr "Ноябрь"
+
+#: venv/lib/python3.10/site-packages/django/utils/dates.py:78
+msgctxt "alt. month"
+msgid "December"
+msgstr "Декабрь"
+
+#: venv/lib/python3.10/site-packages/django/utils/ipv6.py:8
+msgid "This is not a valid IPv6 address."
+msgstr "Это не действительный IPv6-адрес."
+
+#: venv/lib/python3.10/site-packages/django/utils/text.py:84
+#, python-format
+msgctxt "String to return when truncating text"
+msgid "%(truncated_text)s…"
+msgstr "%(truncated_text)s…"
+
+#: venv/lib/python3.10/site-packages/django/utils/text.py:269
+msgid "or"
+msgstr "или"
+
+#. Translators: This string is used as a separator between list elements
+#: venv/lib/python3.10/site-packages/django/utils/text.py:288
+#: venv/lib/python3.10/site-packages/django/utils/timesince.py:135
+msgid ", "
+msgstr ", "
+
+#: venv/lib/python3.10/site-packages/django/utils/timesince.py:8
+#, python-format
+msgid "%(num)d year"
+msgid_plural "%(num)d years"
+msgstr[0] "%(num)d год"
+msgstr[1] "%(num)d лет"
+
+#: venv/lib/python3.10/site-packages/django/utils/timesince.py:9
+#, python-format
+msgid "%(num)d month"
+msgid_plural "%(num)d months"
+msgstr[0] "%(num)d месяц"
+msgstr[1] "%(num)d месяцев"
+
+#: venv/lib/python3.10/site-packages/django/utils/timesince.py:10
+#, python-format
+msgid "%(num)d week"
+msgid_plural "%(num)d weeks"
+msgstr[0] "%(num)d неделя"
+msgstr[1] "%(num)d недель"
+
+#: venv/lib/python3.10/site-packages/django/utils/timesince.py:11
+#, python-format
+msgid "%(num)d day"
+msgid_plural "%(num)d days"
+msgstr[0] "%(num)d день"
+msgstr[1] "%(num)d дней"
+
+#: venv/lib/python3.10/site-packages/django/utils/timesince.py:12
+#, python-format
+msgid "%(num)d hour"
+msgid_plural "%(num)d hours"
+msgstr[0] "%(num)d час"
+msgstr[1] "%(num)d часов"
+
+#: venv/lib/python3.10/site-packages/django/utils/timesince.py:13
+#, python-format
+msgid "%(num)d minute"
+msgid_plural "%(num)d minutes"
+msgstr[0] "%(num)d минута"
+msgstr[1] "%(num)d минут"
+
+#: venv/lib/python3.10/site-packages/django/views/csrf.py:111
+msgid "Forbidden"
+msgstr "Запрещено"
+
+#: venv/lib/python3.10/site-packages/django/views/csrf.py:112
+msgid "CSRF verification failed. Request aborted."
+msgstr "Ошибка проверки CSRF. Запрос отменен."
+
+#: venv/lib/python3.10/site-packages/django/views/csrf.py:116
+msgid ""
+"You are seeing this message because this HTTPS site requires a “Referer "
+"header” to be sent by your web browser, but none was sent. This header is "
+"required for security reasons, to ensure that your browser is not being "
+"hijacked by third parties."
+msgstr ""
+"Вы видите это сообщение, потому что этот HTTPS-сайт требует, чтобы ваш веб-"
+"браузер отправлял заголовок \"Referer\", но он не был отправлен. Этот "
+"заголовок необходим по соображениям безопасности, чтобы убедиться, что ваш "
+"браузер не был захвачен третьими сторонами."
+
+#: venv/lib/python3.10/site-packages/django/views/csrf.py:122
+msgid ""
+"If you have configured your browser to disable “Referer” headers, please re-"
+"enable them, at least for this site, or for HTTPS connections, or for “same-"
+"origin” requests."
+msgstr ""
+"Если вы настроили свой браузер на отключение заголовков \"Referer\", "
+"пожалуйста, включите их снова, хотя бы для этого сайта, или для HTTPS-"
+"соединений, или для запросов с того же источника."
+
+#: venv/lib/python3.10/site-packages/django/views/csrf.py:127
+msgid ""
+"If you are using the <meta name=\"referrer\" content=\"no-referrer\"> tag or "
+"including the “Referrer-Policy: no-referrer” header, please remove them. The "
+"CSRF protection requires the “Referer” header to do strict referer checking. "
+"If you’re concerned about privacy, use alternatives like <a "
+"rel=\"noreferrer\" …> for links to third-party sites."
+msgstr ""
+"Если вы используете тег <meta name=\"referrer\" content=\"no-referrer\"> или "
+"включаете заголовок \"Referrer-Policy: no-referrer\", пожалуйста, удалите "
+"их. Защита CSRF требует заголовка \"Referer\" для строгой проверки. Если вас "
+"беспокоит конфиденциальность, используйте альтернативы, такие как <a "
+"rel=\"noreferrer\" …> для ссылок на сторонние сайты."
+
+#: venv/lib/python3.10/site-packages/django/views/csrf.py:136
+msgid ""
+"You are seeing this message because this site requires a CSRF cookie when "
+"submitting forms. This cookie is required for security reasons, to ensure "
+"that your browser is not being hijacked by third parties."
+msgstr ""
+"Вы видите это сообщение, потому что этот сайт требует наличия cookie CSRF "
+"при отправке форм. Этот cookie необходим по соображениям безопасности, чтобы "
+"убедиться, что ваш браузер не был захвачен третьими сторонами."
+
+#: venv/lib/python3.10/site-packages/django/views/csrf.py:142
+msgid ""
+"If you have configured your browser to disable cookies, please re-enable "
+"them, at least for this site, or for “same-origin” requests."
+msgstr ""
+"Если вы настроили свой браузер на отключение cookie, пожалуйста, включите их "
+"снова, хотя бы для этого сайта или для запросов с того же источника."
+
+#: venv/lib/python3.10/site-packages/django/views/csrf.py:148
+msgid "More information is available with DEBUG=True."
+msgstr "Дополнительную информацию можно получить, установив DEBUG=True."
+
+#: venv/lib/python3.10/site-packages/django/views/generic/dates.py:44
+msgid "No year specified"
+msgstr "Год не указан"
+
+#: venv/lib/python3.10/site-packages/django/views/generic/dates.py:64
+#: venv/lib/python3.10/site-packages/django/views/generic/dates.py:115
+#: venv/lib/python3.10/site-packages/django/views/generic/dates.py:214
+msgid "Date out of range"
+msgstr "Дата выходит за пределы диапазона"
+
+#: venv/lib/python3.10/site-packages/django/views/generic/dates.py:94
+msgid "No month specified"
+msgstr "Месяц не указан"
+
+#: venv/lib/python3.10/site-packages/django/views/generic/dates.py:147
+msgid "No day specified"
+msgstr "День не указан"
+
+#: venv/lib/python3.10/site-packages/django/views/generic/dates.py:194
+msgid "No week specified"
+msgstr "Неделя не указана"
+
+#: venv/lib/python3.10/site-packages/django/views/generic/dates.py:349
+#: venv/lib/python3.10/site-packages/django/views/generic/dates.py:380
+#, python-format
+msgid "No %(verbose_name_plural)s available"
+msgstr "Нет доступных %(verbose_name_plural)s"
+
+#: venv/lib/python3.10/site-packages/django/views/generic/dates.py:652
+#, python-format
+msgid ""
+"Future %(verbose_name_plural)s not available because %(class_name)s."
+"allow_future is False."
+msgstr ""
+"Будущие %(verbose_name_plural)s недоступны, потому что %(class_name)s."
+"allow_future установлено в False."
+
+#: venv/lib/python3.10/site-packages/django/views/generic/dates.py:692
+#, python-format
+msgid "Invalid date string “%(datestr)s” given format “%(format)s”"
+msgstr "Неверная строка даты “%(datestr)s” для формата “%(format)s”"
+
+#: venv/lib/python3.10/site-packages/django/views/generic/detail.py:56
+#, python-format
+msgid "No %(verbose_name)s found matching the query"
+msgstr "Не найдено %(verbose_name)s, соответствующего запросу"
+
+#: venv/lib/python3.10/site-packages/django/views/generic/list.py:70
+msgid "Page is not “last”, nor can it be converted to an int."
+msgstr ""
+"Страница не является “последней” и не может быть преобразована в целое число."
+
+#: venv/lib/python3.10/site-packages/django/views/generic/list.py:77
+#, python-format
+msgid "Invalid page (%(page_number)s): %(message)s"
+msgstr "Неверная страница (%(page_number)s): %(message)s"
+
+#: venv/lib/python3.10/site-packages/django/views/generic/list.py:169
+#, python-format
+msgid "Empty list and “%(class_name)s.allow_empty” is False."
+msgstr "Пустой список и “%(class_name)s.allow_empty” установлено в False."
+
+#: venv/lib/python3.10/site-packages/django/views/static.py:38
+msgid "Directory indexes are not allowed here."
+msgstr "Индексы директорий здесь не разрешены."
+
+#: venv/lib/python3.10/site-packages/django/views/static.py:40
+#, python-format
+msgid "“%(path)s” does not exist"
+msgstr "“%(path)s” не существует"
+
+#: venv/lib/python3.10/site-packages/django/views/static.py:79
+#, python-format
+msgid "Index of %(directory)s"
+msgstr "Индекс директории %(directory)s"
+
+#: venv/lib/python3.10/site-packages/django/views/templates/default_urlconf.html:7
+#: venv/lib/python3.10/site-packages/django/views/templates/default_urlconf.html:220
+msgid "The install worked successfully! Congratulations!"
+msgstr "Установка прошла успешно! Поздравляем!"
+
+#: venv/lib/python3.10/site-packages/django/views/templates/default_urlconf.html:206
+#, python-format
+msgid ""
+"View <a href=\"https://docs.djangoproject.com/en/%(version)s/releases/\" "
+"target=\"_blank\" rel=\"noopener\">release notes</a> for Django %(version)s"
+msgstr ""
+"Просмотрите <a href=\"https://docs.djangoproject.com/en/%(version)s/releases/"
+"\" target=\"_blank\" rel=\"noopener\">примечания к релизу</a> для Django "
+"%(version)s"
+
+#: venv/lib/python3.10/site-packages/django/views/templates/default_urlconf.html:221
+#, python-format
+msgid ""
+"You are seeing this page because <a href=\"https://docs.djangoproject.com/en/"
+"%(version)s/ref/settings/#debug\" target=\"_blank\" "
+"rel=\"noopener\">DEBUG=True</a> is in your settings file and you have not "
+"configured any URLs."
+msgstr ""
+"Вы видите эту страницу, потому что в вашем файле настроек установлено <a "
+"href=\"https://docs.djangoproject.com/en/%(version)s/ref/settings/#debug\" "
+"target=\"_blank\" rel=\"noopener\">DEBUG=True</a>, и вы не настроили URL-"
+"адреса."
+
+#: venv/lib/python3.10/site-packages/django/views/templates/default_urlconf.html:229
+msgid "Django Documentation"
+msgstr "Документация Django"
+
+#: venv/lib/python3.10/site-packages/django/views/templates/default_urlconf.html:230
+msgid "Topics, references, &amp; how-to’s"
+msgstr "Темы, справочные материалы и руководства"
+
+#: venv/lib/python3.10/site-packages/django/views/templates/default_urlconf.html:238
+msgid "Tutorial: A Polling App"
+msgstr "Учебник: Приложение для голосования"
+
+#: venv/lib/python3.10/site-packages/django/views/templates/default_urlconf.html:239
+msgid "Get started with Django"
+msgstr "Начало работы с Django"
+
+#: venv/lib/python3.10/site-packages/django/views/templates/default_urlconf.html:247
+msgid "Django Community"
+msgstr "Сообщество Django"
+
+#: venv/lib/python3.10/site-packages/django/views/templates/default_urlconf.html:248
+msgid "Connect, get help, or contribute"
+msgstr "Подключитесь, получите помощь или внесите свой вклад"
+
+#: venv/lib/python3.10/site-packages/sorl/thumbnail/admin/compat.py:56
+#, fuzzy
+#| msgid "Gallery Image"
+msgid "Clear image"
+msgstr "Изображение галереи"
+
+#~ msgid "Let’s Go Together"
+#~ msgstr "Пойдем вместе"
+
+#~ msgid "Plan Your Trip With us"
+#~ msgstr "Планируйте свое путешествие с нами"
+
+#~ msgid ""
+#~ "Discover the world with us! Every journey is uniquely crafted, ensuring "
+#~ "unforgettable memories and seamless experiences."
+#~ msgstr ""
+#~ "Откройте для себя мир с нами! Каждое путешествие уникально, обеспечивая "
+#~ "незабываемые воспоминания и безупречный опыт."
+
+#~ msgid "Exclusive Trip"
+#~ msgstr "Эксклюзивные поездки"
+
+#~ msgid ""
+#~ "Tailored adventures designed just for you, offering a perfect blend of "
+#~ "comfort and excitement."
+#~ msgstr ""
+#~ "Индивидуальные приключения, созданные специально для вас, сочетание "
+#~ "комфорта и волнения."
+
+#~ msgid "Professional Guide"
+#~ msgstr "Профессиональные гиды"
+
+#~ msgid ""
+#~ "Expert guides passionate about sharing insights, culture, and hidden "
+#~ "gems, making every moment remarkable."
+#~ msgstr ""
+#~ "Экспертные гиды, увлеченные деланием вашего путешествия особенным, делясь "
+#~ "знаниями, культурой и скрытыми жемчужинами."
+
+#~ msgid "Best Place For You"
+#~ msgstr "Лучшее место для вас"
+
+#~ msgid "Most Popular Tour"
+#~ msgstr "Самый популярный тур"
+
+#~ msgid ""
+#~ "Start an unforgettable journey! We’ve selected the most exciting and "
+#~ "popular destinations just for you."
+#~ msgstr ""
+#~ "Начните незабываемое путешествие! Мы выбрали самые захватывающие и "
+#~ "популярные направления специально для вас."
+
+#~ msgid "Meet with Our Team"
+#~ msgstr "Познакомьтесь с нашей командой"
+
+#~ msgid "Our Team Members"
+#~ msgstr "Члены нашей команды"
+
+#~ msgid "Quick Links"
+#~ msgstr "Быстрые ссылки"
+
+#~ msgid "Address"
+#~ msgstr "Адрес"
+
+#~ msgid "Booking"
+#~ msgstr "Бронирование"
+
+#~ msgid "Your Details"
+#~ msgstr "Ваши данные"
+
+#~ msgid "First name"
+#~ msgstr "Имя"
+
+#~ msgid "Last name"
+#~ msgstr "Фамилия"
+
+#~ msgid "Phone"
+#~ msgstr "Телефон"
+
+#~ msgid "Payment Information"
+#~ msgstr "Платежная информация"
+
+#~ msgid "Name on card"
+#~ msgstr "Имя на карте"
+
+#~ msgid "Card number"
+#~ msgstr "Номер карты"
+
+#~ msgid "Expiration date"
+#~ msgstr "Дата окончания"
+
+#~ msgid "MM"
+#~ msgstr "ММ"
+
+#~ msgid "Year"
+#~ msgstr "Год"
+
+#~ msgid "Security code"
+#~ msgstr "Код безопасности"
+
+#~ msgid "Last 3 digits"
+#~ msgstr "Последние 3 цифры"
+
+#~ msgid "Or checkout with Paypal"
+#~ msgstr "Или оплатить через Paypal"
+
+#~ msgid "Pay Now"
+#~ msgstr "Оплатить сейчас"
+
+#~ msgid "Summary"
+#~ msgstr "Резюме"
+
+#~ msgid "Total cost"
+#~ msgstr "Общая стоимость"
+
+#~ msgid "HELP AND SUPPORT"
+#~ msgstr "Помощь и поддержка"
+
+#~ msgid "Monday to Friday 9.00am - 7.30pm"
+#~ msgstr "Понедельник по пятницу с 9:00 до 19:30"
+
+#~ msgid "Top Destination"
+#~ msgstr "Лучшее направление"
+
+#~ msgid "Make Your Tour More Pleasure"
+#~ msgstr "Сделайте ваш тур более приятным"
+
+#~ msgid "About NEO TRIP"
+#~ msgstr "О NEO TRIP"
+
+#~ msgid "Destination Maldives"
+#~ msgstr "Направление Мальдивы"
+
+#~ msgid "Destination Details"
+#~ msgstr "Детали направления"
+
+#~ msgid "Search"
+#~ msgstr "Поиск"
+
+#~ msgid "City Tour"
+#~ msgstr "Городской тур"
+
+#~ msgid "Beach Tours"
+#~ msgstr "Пляжные туры"
+
+#~ msgid "Wildlife Tours"
+#~ msgstr "Туры по дикой природе"
+
+#~ msgid "News & Tips"
+#~ msgstr "Новости и советы"
+
+#~ msgid "Adventure Tours"
+#~ msgstr "Приключенческие туры"
+
+#~ msgid "Mountain Tours"
+#~ msgstr "Горные туры"
+
+#~ msgid "Tour Details"
+#~ msgstr "Детали тура"
+
+#~ msgid "Price Includes"
+#~ msgstr "Цена включает"
+
+#~ msgid "Price Excludes"
+#~ msgstr "Цена не включает"
+
+#~ msgid "Login to Book"
+#~ msgstr "Войти, чтобы забронировать"
+
+#~ msgid " Beach Tours"
+#~ msgstr "Пляжные туры"
+
+#~ msgid "Blog Lists View"
+#~ msgstr "Просмотр списка блогов"
+
+#~ msgid "by David Smith"
+#~ msgstr "автор: Дэвид Смит"
+
+#~ msgid "Popular Tags"
+#~ msgstr "Популярные теги"
+
+#~ msgid "Adventure"
+#~ msgstr "Приключение"
+
+#~ msgid "Rent"
+#~ msgstr "Аренда"
+
+#~ msgid "Innovate"
+#~ msgstr "Инновация"
+
+#~ msgid "Hotel"
+#~ msgstr "Отель"
+
+#~ msgid "Travel"
+#~ msgstr "Путешествие"
+
+#~ msgid "Exploring Love Iceland in Maldives"
+#~ msgstr "Исследование любви Исландии на Мальдивах"
+
+#~ msgid "Single Blog"
+#~ msgstr "Отдельный блог"
+
+#~ msgid "Retention Rate"
+#~ msgstr "Уровень удержания"
+
+#~ msgid "Happy Travellers"
+#~ msgstr "Счастливые путешественники"
+
+#~ msgid "From our gallery"
+#~ msgstr "Из нашей галереи"
+
+#~ msgid "Welcome To NEO TRIP"
+#~ msgstr "Добро пожаловать в NEO TRIP"
+
+#~ msgid "We are world reputed travel agency"
+#~ msgstr "Мы всемирно известное туристическое агентство"
+
+#~ msgid ""
+#~ "We are a world-renowned and trusted travel agency. We offer the best "
+#~ "services to make your journey unforgettable. We create travel options "
+#~ "tailored to the unique needs of each of our clients."
+#~ msgstr ""
+#~ "Мы — всемирно известное и надежное туристическое агентство. Мы предлагаем "
+#~ "лучшие услуги, чтобы ваше путешествие стало незабываемым. Мы создаем "
+#~ "туры, учитывающие уникальные потребности каждого клиента."
+
+#~ msgid ""
+#~ "Our exclusive trips will take you to the most beautiful and unique "
+#~ "destinations. We provide the opportunity to travel comfortably and "
+#~ "safely, with carefully crafted programs designed just for you."
+#~ msgstr ""
+#~ "Наши эксклюзивные туры отправят вас в самые красивые и уникальные "
+#~ "направления. Мы предоставляем возможность путешествовать комфортно и "
+#~ "безопасно, с тщательно разработанными программами, созданными специально "
+#~ "для вас."
+
+#~ msgid "Safety First Always"
+#~ msgstr "Безопасность всегда на первом месте"
+
+#~ msgid ""
+#~ "Your safety is our top priority. We ensure that every trip is as safe and "
+#~ "secure as possible. The best safety measures are always in place for each "
+#~ "journey."
+#~ msgstr ""
+#~ "Ваша безопасность — наш главный приоритет. Мы гарантируем, что каждое "
+#~ "путешествие будет максимально безопасным. Для каждого путешествия всегда "
+#~ "предусмотрены лучшие меры безопасности."
+
+#~ msgid ""
+#~ "Our experienced and knowledgeable guides offer you the best travel "
+#~ "experience. They have the expertise to make your journey even more "
+#~ "enriching and enjoyable."
+#~ msgstr ""
+#~ "Наши опытные и знающие гиды обеспечат вам лучший опыт путешествий. Они "
+#~ "обладают знаниями, которые сделают ваше путешествие еще более "
+#~ "увлекательным и приятным."
+
+#, fuzzy
+#~| msgid "Get unforgettable pleasure with us"
+#~ msgid "Get unforgetable pleasure with us"
+#~ msgstr "Получите незабываемое удовольствие вместе с нами"
+
+#~ msgid "Natural Wonder of the world"
+#~ msgstr "Природное чудо мира"
+
+#~ msgid "Let’s make your best trip with us"
+#~ msgstr "Давайте сделаем ваше лучшее путешествие с нами"
+
+#~ msgid "Explore beauty of the whole world"
+#~ msgstr "Исследуйте красоту всего мира"
+
+#~ msgid "Road, New York, Canada"
+#~ msgstr "Улица, Нью-Йорк, Канада"
+
+#~ msgid "Recent Posts"
+#~ msgstr "Недавние публикации"
+
+#~ msgid "Exploring The Green Spaces Of the island maldives"
+#~ msgstr "Исследование зеленых уголков острова Мальдивы"
+
+#~ msgid "Harmony With Nature Of Belgium Tour and travel"
+#~ msgstr "Гармония с природой в туре по Бельгии"
+
+#~ msgid "Exploring The Green Spaces Of Realar Residence"
+#~ msgstr "Исследование зеленых уголков резиденции Realar"
+
+#~ msgid "more"
+#~ msgstr "больше"
+
+#~ msgid "language"
+#~ msgstr "Язык"

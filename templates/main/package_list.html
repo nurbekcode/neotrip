@@ -1,0 +1,122 @@
+{% extends "base.html" %}
+{% load static %}
+{% load i18n %}
+
+{% block body %}
+    <!--==============================
+    Breadcumb
+    ============================== -->
+    <div class="breadcumb-wrapper" data-bg-src="{% static 'assets/img/bg/breadcumb-bg.jpg' %}" style="height: 600px;">
+        <div class="container">
+            <div class="breadcumb-content">
+                <ul class="breadcumb-menu">
+                    <!-- Add breadcrumb items if needed -->
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!--==============================
+    Product Area
+    ==============================-->
+    <section class="space">
+        <div class="container">
+            <div class="row">
+                {% if page_obj %}
+                    <div class="col-xxl-8 col-lg-7">
+                        <div class="tab-content" id="nav-tabContent">
+                            <div class="tab-pane fade active show" id="tab-grid" role="tabpanel" aria-labelledby="tab-tour-grid">
+                                <div class="row gy-24 gx-24">
+                                    {% for i in page_obj %}
+                                    <div class="col-12">
+                                        <div class="tour-box style-flex th-ani" style="margin-bottom: 20px;">
+                                            <div class="tour-box_img global-img" style="width: 400px;">
+                                                <a href="{% url 'tour_tour_detail' i.id %}"><img src="{{ i.photo.url }}" alt="{% trans 'image' %}" style="width: 400px; height: 274px;"></a>
+                                            </div>
+                                            <div class="tour-content">
+                                                <h3 class="box-title"><a href="{% url 'tour_tour_detail' i.id %}">{{ i.title }}</a></h3>
+                                                <div class="tour-rating">
+                                                    <div class="star-rating" role="img" aria-label="{% trans 'Rated 5.00 out of 5' %}">
+                                                        <span style="width:100%">{% trans "Rated" %} <strong class="rating"></strong> {% trans "out of 5 based on" %} <span class="rating">4.8</span> ({% trans "4.8 Rating" %})</span>
+                                                    </div>
+                                                    <a href="{% url 'tour_tour_detail' i.id %}" class="woocommerce-review-link">(<span class="count">4.8</span> {% trans "Rating" %})</a>
+                                                </div>
+                                                <h4 class="tour-box_price"><span class="currency">{{ i.calc_disc }} </span></h4>
+                                                <div class="tour-action">
+                                                    <span><i class="fa-light fa-clock"></i>{{ i.duration }}</span>
+                                                    <a href="{% url 'tour_tour_detail' i.id %}" class="th-btn style4">{% trans "Detail View" %}</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Pagination Section -->
+                        <div class="th-pagination text-center mt-60">
+                            <ul>
+                                {% if page_obj.has_previous %}
+                                <li>
+                                    <a href="?page={{ page_obj.previous_page_number }}" class="prev-page">
+                                        <img src="{% static 'assets/img/icon/arrow-left4.svg' %}" alt="">
+                                    </a>
+                                </li>
+                                {% endif %}
+
+                                {% for num in page_obj.paginator.page_range %}
+                                <li>
+                                    <a href="?page={{ num }}" class="{% if page_obj.number == num %}active{% endif %}">
+                                        {{ num }}
+                                    </a>
+                                </li>
+                                {% endfor %}
+
+                                {% if page_obj.has_next %}
+                                <li>
+                                    <a href="?page={{ page_obj.next_page_number }}" class="next-page">
+                                        {% trans "Next" %} <img src="{% static 'assets/img/icon/arrow-right4.svg' %}" alt="">
+                                    </a>
+                                </li>
+                                {% endif %}
+                            </ul>
+                        </div>
+                    </div>
+                {% endif %}
+
+                <!-- Sidebar Section -->
+                <div class="col-xxl-4 col-lg-5">
+                    <!-- Sidebar Categories Section -->
+                    <aside class="sidebar-area">
+                        <div class="widget widget_categories">
+                            <h3 class="widget_title">{% trans "Categories" %}</h3>
+                            <ul>
+                                {% for category in categories %}
+                                    <li>
+                                        <a href="{% url 'category_tours' category.id %}">
+                                            <img src="{% static 'assets/img/theme-img/map.svg' %}" alt="">
+                                            {{ category.name }}
+                                        </a>
+                                        <span>({{ category.tours.count }})</span> <!-- Kategoriyaga tegishli turlar soni -->
+                                    </li>
+                                {% endfor %}
+                            </ul>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </div>
+
+        <!-- Shape Decorations -->
+        <div class="shape-mockup shape1 d-none d-xxl-block" data-bottom="7%" data-right="8%">
+            <img src="{% static 'assets/img/shape/shape_1.png' %}" alt="shape">
+        </div>
+        <div class="shape-mockup shape2 d-none d-xl-block" data-bottom="1%" data-right="7%">
+            <img src="{% static 'assets/img/shape/shape_2.png' %}" alt="shape">
+        </div>
+        <div class="shape-mockup shape3 d-none d-xxl-block" data-bottom="2%" data-right="4%">
+            <img src="{% static 'assets/img/shape/shape_3.png' %}" alt="shape">
+        </div>
+    </section>
+{% endblock body %}
